@@ -62,3 +62,39 @@ Welcome to the Ecletsy wiki!
 
 ## vendors
 
+<table>
+  <tr>
+    <th>column name</th>
+    <th>data type</th>
+    <th>constraints</th>
+  </tr>
+  <tr>
+    <td>vendor_id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>vendor_name</td>
+    <td>string</td>
+    <td>not null, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>owner_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
+
+* owner_id references users
+* index on owner_name, unique: true
+* index on owner_id
