@@ -1,3 +1,5 @@
 # _Ecletsy_
 
 Documentation of the full Stack Project to clone Etsy.
+
+* [Database Schema](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/Database-Schema)
