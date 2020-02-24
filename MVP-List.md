@@ -1,4 +1,4 @@
-Ecletsy is a clone of online retailer Etsy, a marketplace for unique and creative goods. On Ecletsy a user can create an account shop for products from various vendors, review and rate products as well as buy or sell handmade/ vintage products.
+## _Ecletsy_ is a clone of online retailer Etsy, a marketplace for unique and creative goods. On Ecletsy a user can create an account shop for products from various vendors, review and rate products as well as buy or sell handmade/ vintage products.
 
 1. **Hosting on AWS** (3/2/2010)
 
