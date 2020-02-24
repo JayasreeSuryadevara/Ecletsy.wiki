@@ -177,49 +177,29 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
+    <td>review_id</td>
+    <td>integer</td>
+    <td>not null, primary_key</td>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
     <td>product_id</td>
     <td>integer</td>
-    <td>not null, primary key</td>
+    <td>not null, indexed, foreign key</td>
   </tr>
   <tr>
-    <td>product_name</td>
-    <td>string</td>
-    <td>not null, indexed, unique</td>
-  </tr>
-  <tr>
-    <td>price</td>
-    <td>float</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>short_desc</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>long_desc</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>vendor_id</td>
+    <td>rating</td>
     <td>integer</td>
-    <td>not null, indexed, foreign_key</td>
-  </tr>
-  <tr>
-    <td>category</td>
-    <td>string</td>
     <td>not null</td>
   </tr>
   <tr>
-    <td>type</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>color_tag</td>
-    <td>string</td>
-    <td>not null</td>
+    <td>body</td>
+    <td>text</td>
+    <td></td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -232,7 +212,6 @@ Welcome to the Ecletsy wiki!
     <td>not null</td>
   </tr>
 </table>
-
 * user_id references users
 * product_id references products
 * index on user_id
