@@ -17,7 +17,7 @@ _Ecletsy_ is a clone of online retailer Etsy, a marketplace for unique and creat
 * Users can submit search queries and view a list of matching products
 * Users can input keywords in the search bar and view the autocomplete functionality
 
-5. ** Shopping cart** (3/9/2020, 2 days)
+5. **Shopping cart** (3/9/2020, 2 days)
 * Users can navigate to a product page and add the item to the cart
 * Users can view all products in cart on shopping cart page
 * Users can view all products in cart in the checkout page
