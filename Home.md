@@ -298,3 +298,52 @@ Welcome to the Ecletsy wiki!
     <td>not null</td>
   </tr>
 </table>
+
+* product_id references products
+* user_id references users
+* index on user_id
+
+## transactions
+
+<table>
+  <tr>
+    <th>column name</th>
+    <th>date type</th>
+    <th>constraints</th>
+  </tr>
+  <tr>
+    <td>transaction_id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>cart_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>amount</td>
+    <td>float</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
+
+* cart_id references shopping_carts
+* user_id references users
+* index on cart_id, unique: true
+* index on user_id
