@@ -108,19 +108,49 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>vendor_id</td>
+    <td>product_id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
   <tr>
-    <td>vendor_name</td>
+    <td>product_name</td>
     <td>string</td>
     <td>not null, indexed, unique</td>
   </tr>
   <tr>
-    <td>owner_id</td>
+    <td>price</td>
+    <td>float</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>short_desc</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>long_desc</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>vendor_id</td>
     <td>integer</td>
-    <td>not null, indexed, foreign key</td>
+    <td>not null, indexed, foreign_key</td>
+  </tr>
+  <tr>
+    <td>category</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>color_tag</td>
+    <td>string</td>
+    <td>not null</td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -137,3 +167,5 @@ Welcome to the Ecletsy wiki!
 * vendor_id references vendors
 * index on vendor_id
 * index on product_name, unique: true
+
+## 
