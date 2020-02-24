@@ -168,4 +168,74 @@ Welcome to the Ecletsy wiki!
 * index on vendor_id
 * index on product_name, unique: true
 
-## 
+## reviews
+
+<table>
+  <tr>
+    <th>column name</th>
+    <th>data type</th>
+    <th>constraints</th>
+  </tr>
+  <tr>
+    <td>product_id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>product_name</td>
+    <td>string</td>
+    <td>not null, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>price</td>
+    <td>float</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>short_desc</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>long_desc</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>vendor_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign_key</td>
+  </tr>
+  <tr>
+    <td>category</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>color_tag</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
+
+* user_id references users
+* product_id references products
+* index on user_id
+* index on product_id
+* rating has to be between 1 and 5
+
