@@ -4,14 +4,12 @@
           101: {
                   id: 101,
                   username: "Jaya",
-                  email: "jaya@test.com",
-                  address: "99 Street Name, City, CA 99999",
+                  email: "jaya@test.com"
                 },
           102: {
                   id: 102,
                   username: "Shopper1",
-                  email: "shopper1@test.com",
-                  address: "99 Street Name, City, NY 99999",
+                  email: "shopper1@test.com"
                }
             },
       vendors: {
