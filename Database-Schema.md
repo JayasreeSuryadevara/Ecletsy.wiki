@@ -145,6 +145,7 @@ Welcome to the Ecletsy wiki!
 </table>
 
 * vendor_id references vendors
+* index on [:user_id, :product_id], unique: true
 * index on vendor_id
 * index on product_name, unique: true
 
