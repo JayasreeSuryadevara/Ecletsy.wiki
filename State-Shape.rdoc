@@ -24,17 +24,15 @@
                   id: 1001
                   product_name: "CJRedStoneEarrings",
                   price: 24.99,
-                  short_desc: "Garnet Birthstone Earrings",
+                  desc: "Garnet Birthstone Earrings",
                   vendor_id: 501,
-                  category: "Jewellery"
              },
           1002: {
                   id: 1002
                   product_name: "CJGoldEarrings",
                   price: 34.99,
-                  short_desc: "Gold Earrings",
+                  desc: "Gold Earrings",
                   vendor_id: 501,
-                  category: "Jewellery"
                 }
               },
         reviews: {
@@ -55,23 +53,25 @@
             },
         shopping_carts: {
             505: {
+                  id: 505,
                   user_id: 102,
+                  resolved: true
                 }
             },
         cart_items: {
             2011: {
                   id: 2011,
                   product_id: 1001,
-                  user_id: 102,
-                  quantity: 1,
-                  cart_id: 505
+                  cart_id: 505,
+                  quantity: 1
+
               },
             2012: {
                   id: 2012,
                   product_id: 1002,
-                  user_id: 102,
-                  quantity: 1,
-                  cart_id: 505           
+                  cart_id: 505,
+                  quantity: 1
+           
               }
          },
       },
