@@ -3,7 +3,7 @@ Backend Routes
 *HTML*
 * GET / StaticPagesController#root
 
-API Endpoints
+=== API Endpoints
 
 *users*
 * GET /api/users/:id - returns information for a specific user (specified by user_id)
