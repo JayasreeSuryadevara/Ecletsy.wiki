@@ -1,4 +1,4 @@
-Frontend components are organized as follows:
+**Frontend components are organized as follows:**
 
 * Root
 * App
@@ -6,7 +6,8 @@ Frontend components are organized as follows:
 * (main component goes here)
 * Footer
 
-The following routes, defined in App, will render components between NavBar and Footer.
+**The following routes, defined in App, will render components between NavBar and Footer.**
+
 * / When not logged in
 ** ProductIndex
 * / When logged in
@@ -20,15 +21,17 @@ SessionForm
 LoginForm
 /users/:userId
 
-CollectionShow
+**ProductsBar**
 The following routes, defined in App, will render components between Header and Footer.
   /
       ProductsIndex
   /products
-      ProductsIndex
+     ProductsIndex
   /product/:id
       ProductShow
-  /checkout/cart 
+  /
+***
+checkout/cart 
       CartItemsIndex
   /product/:id/review
       ReviewForm
