@@ -92,6 +92,7 @@ Welcome to the Ecletsy wiki!
 
 * owner_id references users
 * index on owner_name, unique: true
+* index on vendor_name, unique: true
 * index on owner_id
 
 ## products
