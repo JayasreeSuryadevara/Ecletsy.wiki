@@ -10,7 +10,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>user_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
@@ -69,7 +69,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>vendor_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
@@ -108,7 +108,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>product_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
@@ -124,11 +124,6 @@ Welcome to the Ecletsy wiki!
   </tr>
   <tr>
     <td>short_desc</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>long_desc</td>
     <td>string</td>
     <td>not null</td>
   </tr>
@@ -177,7 +172,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>review_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary_key</td>
   </tr>
@@ -228,7 +223,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>cart_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
@@ -236,11 +231,6 @@ Welcome to the Ecletsy wiki!
     <td>user_id</td>
     <td>integer</td>
     <td>not null, indexed, foreign_key</td>
-  </tr>
-  <tr>
-    <td>transaction_id</td>
-    <td>integer</td>
-    <td>not null, indexed, foreign key</td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -268,7 +258,7 @@ Welcome to the Ecletsy wiki!
     <th>constraints</th>
   </tr>
   <tr>
-    <td>item_id</td>
+    <td>id</td>
     <td>integer</td>
     <td>not null, primary key</td>
   </tr>
@@ -303,47 +293,3 @@ Welcome to the Ecletsy wiki!
 * user_id references users
 * index on user_id
 
-## transactions
-
-<table>
-  <tr>
-    <th>column name</th>
-    <th>date type</th>
-    <th>constraints</th>
-  </tr>
-  <tr>
-    <td>transaction_id</td>
-    <td>integer</td>
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>cart_id</td>
-    <td>integer</td>
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>user_id</td>
-    <td>integer</td>
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>amount</td>
-    <td>float</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>created_at</td>
-    <td>datetime</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td>
-    <td>not null</td>
-  </tr>
-</table>
-
-* cart_id references shopping_carts
-* user_id references users
-* index on cart_id, unique: true
-* index on user_id
