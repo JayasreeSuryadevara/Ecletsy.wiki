@@ -1,4 +1,5 @@
 Backend Routes
+
 HTML
 GET / StaticPagesController#root
 API Endpoints
@@ -19,9 +20,8 @@ PATCH /api/products/:id - edit a product
 DELETE /api/products/:id - delete a product
 
 cart
-GET /api/:user_id/cart - returns information about the cart for a specifc user
+GET /api/:user_id/cart - returns information about the cart for a specific user
 PATCH /api/:user_id/cart - edit information of a cart of a specific user
-Note: there is no GET /api/:product_id/reviews because the reviews for a specific product will be viewable on a product's show page. See Sample State
 
 reviews
 POST /api/:product_id/reviews - creates a review
