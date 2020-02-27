@@ -6,34 +6,33 @@
 * (main component goes here)
 * Footer
 
-**The following routes, defined in App, will render components between NavBar and Footer.**
+**Main Component:**
+The following routes, defined in App, will render components between NavBar and Footer.
 
-* / When not logged in
-** ProductIndex
-* / When logged in
-** ProductIndex
-** Favorites(Bonus)
-** Shopping Cart Items
+* / -- When not logged in
+*** ProductIndex
+* / -- When logged in
+*** ProductIndex
+*** Favorites(Bonus)
+*** Shopping Cart Items
 
-SessionForm
-/signup
+* SessionForm
+***/signup
 
-LoginForm
-/users/:userId
+* LoginForm
+***/users/:userId
 
 **ProductsBar**
 The following routes, defined in App, will render components between Header and Footer.
-  /
-      ProductsIndex
-  /products
-     ProductsIndex
-  /product/:id
-      ProductShow
-  /
-***
-checkout/cart 
-      CartItemsIndex
-  /product/:id/review
-      ReviewForm
+* /
+**** ProductsIndex
+*/products
+**** ProductsIndex
+* /product/:id
+**** ProductShow
+* /checkout/cart 
+****CartItemsIndex
+*/product/:id/review
+****ReviewForm
 
 ***
