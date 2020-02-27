@@ -215,6 +215,11 @@ Welcome to the Ecletsy wiki!
     <td>not null, indexed, foreign_key</td>
   </tr>
   <tr>
+    <td>resolved</td>
+    <td>boolean</td>
+    <td>not null</td>
+  </tr>
+  <tr>
     <td>created_at</td>
     <td>datetime</td>
     <td>not null</td>
