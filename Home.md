@@ -9,3 +9,5 @@ Ecletsy is a clone of online retailer Etsy, a marketplace for unique and creativ
 * [State Shape](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/State-Shape)
 
 * [Frontend Routes and Components](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/Frontend-Routes-and-Components)
+
+* [Backend Routes](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/Backend-Routes)
