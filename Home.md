@@ -6,4 +6,4 @@ Ecletsy is a clone of online retailer Etsy, a marketplace for unique and creativ
 
 * [MVP List](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/MVP-List)
 
-* [Shape of Application State](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/Application-State)
+* [State Shape](https://github.com/JayasreeSuryadevara/Ecletsy/wiki/Application-State)
