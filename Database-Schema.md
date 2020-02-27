@@ -146,7 +146,6 @@ Welcome to the Ecletsy wiki!
 </table>
 
 * vendor_id references vendors
-* index on [:user_id, :product_id], unique: true
 * index on vendor_id
 * index on product_name, unique: true
 
@@ -197,6 +196,7 @@ Welcome to the Ecletsy wiki!
 
 * user_id references users
 * product_id references products
+* index on [:user_id, :product_id], unique: true
 * index on user_id
 * index on product_id
 * rating has to be between 1 and 5
@@ -253,11 +253,6 @@ Welcome to the Ecletsy wiki!
     <td>not null, foreign key</td>
   </tr>
   <tr>
-    <td>user_id</td>
-    <td>integer</td>
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
     <td>cart_id</td>
     <td>integer</td>
     <td>not null, indexed, foreign key</td>
@@ -280,7 +275,6 @@ Welcome to the Ecletsy wiki!
 </table>
 
 * product_id references products
-* user_id references users
 * cart_id references shopping_carts
 * index on cart_id
 * index on user_id
