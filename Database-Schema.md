@@ -279,5 +279,7 @@ Welcome to the Ecletsy wiki!
 
 * product_id references products
 * user_id references users
+* cart_id references shopping_carts
+* index on cart_id
 * index on user_id
 
