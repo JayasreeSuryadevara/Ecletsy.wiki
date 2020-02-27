@@ -7,17 +7,17 @@ _Ecletsy_ is a marketplace for unique and creative goods. On Ecletsy a user can 
 * Users can't access certain features without logging in (e.g. account information, cart)
 * Login form Styling
 
-3. **Shop and products** (3/4/2020, 2 days)
-* Users can add/delete items from the shopping cart, shopping cart view
-* Styling of main search bar -- will have the name, searchbar, signin button and shopping cart icon. 
-* Creation of the nav bar menu and styling
-
-4. **Product Listings** (3/9/2020, 2 days)
+3. **Product Listings** (3/4/2020, 2 days)
 * Users can navigate to a product page and add the item to the cart
 * Users can modify product quantity
 * Users can remove a product from the cart
 
-5. **Reviews** (3/11/2020, 2 days) (Logged in users only)
+4. **Shopping Cart** (3/6/2020, 2 days)
+* Users can add/delete items from the shopping cart, shopping cart view
+* Styling of main search bar -- will have the name, searchbar, signin button and shopping cart icon. 
+* Creation of the nav bar menu and styling
+
+5. **Reviews** (3/10/2020, 2 days) (Logged in users only)
 * Users can add review to a product when logged in
 * All users (even without logging in) can view a list of reviews for a product
 
