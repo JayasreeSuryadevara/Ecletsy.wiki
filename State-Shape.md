@@ -28,9 +28,7 @@
                   price: 24.99,
                   short_desc: "Garnet Birthstone Earrings",
                   vendor_id: 501,
-                  category: "Jewellery",
-                  type: "Earrings",
-                  color_tag: "Red"
+                  category: "Jewellery"
              },
           1002: {
                   id: 1002
@@ -38,9 +36,7 @@
                   price: 34.99,
                   short_desc: "Gold Earrings",
                   vendor_id: 501,
-                  category: "Jewellery",
-                  type: "Earrings",
-                  color_tag: "Gold"
+                  category: "Jewellery"
                 }
               },
         reviews: {
@@ -80,5 +76,14 @@
                   cart_id: 505           
               }
          },
-
+      },
+    session: {
+        current_user: 102
+      },
+    errors: {
+        session: ["Incorrect email/password combination"],
+        user: [],
+        cart: ["Your cart is empty"],
+        review: []
+      }
 }
