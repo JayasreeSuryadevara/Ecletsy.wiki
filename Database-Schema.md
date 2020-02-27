@@ -40,11 +40,6 @@ Welcome to the Ecletsy wiki!
     <td>not null</td>
   </tr>
   <tr>
-    <td>birthday</td>
-    <td>date</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>created_at</td>
     <td>datetime</td>
     <td>not null</td>
@@ -123,7 +118,7 @@ Welcome to the Ecletsy wiki!
     <td>not null</td>
   </tr>
   <tr>
-    <td>short_desc</td>
+    <td>desc</td>
     <td>string</td>
     <td>not null</td>
   </tr>
@@ -134,16 +129,6 @@ Welcome to the Ecletsy wiki!
   </tr>
   <tr>
     <td>category</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>type</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>color_tag</td>
     <td>string</td>
     <td>not null</td>
   </tr>
@@ -245,9 +230,7 @@ Welcome to the Ecletsy wiki!
 </table>
 
 * user_id references users
-* transaction_id references transactions
 * index on user_id
-* index on transaction_id
 
 ## cart_items
 
@@ -269,6 +252,11 @@ Welcome to the Ecletsy wiki!
   </tr>
   <tr>
     <td>user_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>cart_id</td>
     <td>integer</td>
     <td>not null, indexed, foreign key</td>
   </tr>
