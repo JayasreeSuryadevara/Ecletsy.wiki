@@ -20,12 +20,16 @@ Backend Routes
 * PATCH /api/products/:id - edit a product
 * DELETE /api/products/:id - delete a product
 
+*vendors*
+* GET /api/vendors/:id/products - returns all products for a vendor
+
 *cart*
-* GET /api/:user_id/cart - returns information about the cart for a specific user
-* PATCH /api/:user_id/cart - edit information of a cart of a specific user
+* GET /api/carts/:id - returns information about the cart for a specific user
+* PATCH /api/carts/:id - edit information of a cart of a specific user
 
 *reviews*
-* POST /api/:product_id/reviews - creates a review
-* PATCH /api/:product_id/reviews/:id - edit a review
-* DELETE /api/:product_id/reviews/:id - delete a review
+* GET /api/products/:id/reviews -- Indexes all review for a product
+* POST /api/products/:id/reviews - creates a review
+* PATCH /api/reviews/:id - edit a review
+* DELETE /api/reviews/:id - delete a review
 
