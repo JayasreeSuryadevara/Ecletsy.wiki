@@ -21,7 +21,7 @@ _Ecletsy_ is a marketplace for unique and creative goods. On Ecletsy a user can 
 * Users can add review to a product when logged in
 * All users (even without logging in) can view a list of reviews for a product
 
-6.**Bonus: Favorites **
+6.**Bonus: Favorites**
 * User can set a product as favorite
 * Favorites page to list favorites
 
