@@ -16,7 +16,8 @@
           501: {
                   id: 501,
                   vendor_name: "Crafty Jewellery",
-                  owner_id: 101
+                  owner_id: 101,
+                  productIds: [1001,1002]
                }
              },
        products: {
@@ -26,6 +27,7 @@
                   price: 24.99,
                   desc: "Garnet Birthstone Earrings",
                   vendor_id: 501,
+                  reviewIds: [2011]
              },
           1002: {
                   id: 1002
@@ -33,6 +35,7 @@
                   price: 34.99,
                   desc: "Gold Earrings",
                   vendor_id: 501,
+                  reviewIds: [2012]
                 }
               },
         reviews: {
