@@ -91,7 +91,6 @@ Welcome to the Ecletsy wiki!
 </table>
 
 * owner_id references users
-* index on owner_name, unique: true
 * index on vendor_name, unique: true
 * index on owner_id
 
