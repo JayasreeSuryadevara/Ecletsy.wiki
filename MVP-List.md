@@ -11,6 +11,7 @@ _Ecletsy_ is a marketplace for unique and creative goods. On Ecletsy a user can 
 * Users can create/ edit/ delete products
 * Users can navigate to products page
 * Users can navigate back to the product Index page.
+* User can create a vendor to add products.
 
 4. **Shopping Cart** (3/6/2020, 2 days)
 * Users can add the item to the cart
