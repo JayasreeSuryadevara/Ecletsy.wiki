@@ -22,7 +22,7 @@ Backend Routes
 
 *vendors*
 * GET /api/vendors/:id/products - returns all products for a vendor
-* POST /api/vendors/:id/reviews - add a new vendor
+* POST /api/vendors - add a new vendor
 * PATCH /api/vendors/:id - update a vendor
 * DELETE /api/vendors/:id - delete a vendor
 
